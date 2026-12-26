@@ -1,3 +1,4 @@
+# Deploy the personal comeback dashboard to GitHub Pages.
 name: Deploy personal comeback dashboard
 on:
   push:
